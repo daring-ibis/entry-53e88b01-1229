@@ -1,6 +1,6 @@
 from pathlib import Path
 
-TEXT = "We locked ourselves in after the deadbolt offered us a permanent job inside, off the key hook, not proud of how fast we said yes."
+TEXT = "We locked ourselves in because your phone gets a goodnight kiss and we get a hook."
 
 
 def main():
